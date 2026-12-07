@@ -164,3 +164,32 @@ body a {color: #ff7777; text-decoration: none}
 	opacity: 0.08;
 	background: linear-gradient(180deg, #ffaaaaff, #00000000)
 }
+
+
+
+@media (max-width: 700px) {
+
+    .container {
+        width: 95%;
+        margin: auto;
+        gap: 15px
+    }
+
+    .header {gap: 10px}
+    .header-title {font-size: 8vw}
+    .header-text {font-size: 5vw}
+
+    .content-title {font-size: 7vw}
+    .content-text {font-size: 4.6vw}
+
+    .divider {height: 1px}
+
+    .nav-buttons {height: 20px}
+    .nav-buttons button {
+        height: 20px;
+        font-size: 3.4vw
+    }
+
+    .nav-panel {min-height: 62px}
+    .nav-context {font-size: 4.5vw !important}
+}
