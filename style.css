@@ -479,6 +479,7 @@ html {
 	.headergfx {
 		aspect-ratio: 3/1 !important;
 		margin-bottom: 0px;
+		max-height: 100px
 	}
 	.hg-bar-text {
 		font-size: 1vw
